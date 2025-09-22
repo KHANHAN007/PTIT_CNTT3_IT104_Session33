@@ -1,0 +1,94 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 14 Pro",
+      "description": "Điện thoại thông minh cao cấp với camera 48MP và chip A16 Bionic",
+      "price": 29990000,
+      "image": "https://cdn.tgdd.vn/Products/Images/42/251192/iphone-14-pro-tim-1.jpg",
+      "quantity": 21
+    },
+    {
+      "id": 2,
+      "name": "MacBook Air M2",
+      "description": "Laptop siêu mỏng với chip M2 mạnh mẽ và pin 18 giờ",
+      "price": 31990000,
+      "image": "https://cdn.tgdd.vn/Products/Images/42/251192/iphone-14-pro-tim-1.jpg",
+      "quantity": 4
+    },
+    {
+      "id": 3,
+      "name": "iPad Pro 11 inch",
+      "description": "Máy tính bảng chuyên nghiệp với chip M2 và màn hình Liquid Retina",
+      "price": 23490000,
+      "image": "https://cdn.tgdd.vn/Products/Images/42/251192/iphone-14-pro-tim-1.jpg",
+      "quantity": 7
+    },
+    {
+      "id": 4,
+      "name": "AirPods Pro 2",
+      "description": "Tai nghe không dây với khử tiếng ồn chủ động thế hệ mới",
+      "price": 6990000,
+      "image": "https://cdn.tgdd.vn/Products/Images/42/251192/iphone-14-pro-tim-1.jpg",
+      "quantity": 14
+    },
+    {
+      "id": 5,
+      "name": "Apple Watch Series 8",
+      "description": "Đồng hồ thông minh với tính năng theo dõi sức khỏe tiên tiến",
+      "price": 10990000,
+      "image": "https://cdn.tgdd.vn/Products/Images/42/251192/iphone-14-pro-tim-1.jpg",
+      "quantity": 12
+    }
+  ],
+  "cart": [
+    {
+      "id": 1,
+      "product": {
+        "id": 1,
+        "name": "iPhone 14 Pro",
+        "description": "Điện thoại thông minh cao cấp với camera 48MP và chip A16 Bionic",
+        "price": 29990000,
+        "image": "https://cdn.tgdd.vn/Products/Images/42/251192/iphone-14-pro-tim-1.jpg",
+        "quantity": 10
+      },
+      "quantity": 2
+    },
+    {
+      "id": 2,
+      "product": {
+        "id": 4,
+        "name": "AirPods Pro 2",
+        "description": "Tai nghe không dây với khử tiếng ồn chủ động thế hệ mới",
+        "price": 6990000,
+        "image": "https://cdn.tgdd.vn/Products/Images/42/251192/iphone-14-pro-tim-1.jpg",
+        "quantity": 15
+      },
+      "quantity": 6
+    },
+    {
+      "product": {
+        "id": 2,
+        "name": "MacBook Air M2",
+        "description": "Laptop siêu mỏng với chip M2 mạnh mẽ và pin 18 giờ",
+        "price": 31990000,
+        "image": "https://cdn.tgdd.vn/Products/Images/42/251192/iphone-14-pro-tim-1.jpg",
+        "quantity": 5
+      },
+      "quantity": 1,
+      "id": 3
+    },
+    {
+      "product": {
+        "id": 3,
+        "name": "iPad Pro 11 inch",
+        "description": "Máy tính bảng chuyên nghiệp với chip M2 và màn hình Liquid Retina",
+        "price": 23490000,
+        "image": "https://cdn.tgdd.vn/Products/Images/42/251192/iphone-14-pro-tim-1.jpg",
+        "quantity": 8
+      },
+      "quantity": 1,
+      "id": 4
+    }
+  ]
+}
